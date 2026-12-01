@@ -1,6 +1,6 @@
 # Personal Portfolio Website
 
-A responsive personal portfolio for Muhammad Sayyah Ghunaim, Backend Developer. The site keeps the original dark visual identity and 3D drone, with a recruiter-focused introduction, project summaries, skills, education, contact links, and a CV linked from Google Drive.
+A responsive personal portfolio for Muhammad Sayyah Ghunaim, Backend Engineer. The site keeps the original dark visual identity and 3D drone, with a recruiter-focused introduction, project summaries, skills, education, contact links, and a CV linked from Google Drive.
 
 ## Live site
 
