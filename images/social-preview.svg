@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Muhammad Sayyah Ghunaim — Backend Developer</title>
+  <desc id="description">A dark cinematic portfolio preview with backend technologies and a subtle drone-inspired orbital graphic.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090d12"/>
+      <stop offset=".62" stop-color="#111a24"/>
+      <stop offset="1" stop-color="#102c2b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#6de0c2" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#6de0c2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <ellipse cx="985" cy="315" rx="340" ry="320" fill="url(#glow)"/>
+  <g fill="none" stroke="#6de0c2" stroke-opacity=".28">
+    <ellipse cx="946" cy="315" rx="252" ry="104" transform="rotate(-28 946 315)"/>
+    <ellipse cx="946" cy="315" rx="252" ry="104" transform="rotate(32 946 315)"/>
+    <circle cx="946" cy="315" r="152"/>
+  </g>
+  <g fill="#6de0c2">
+    <circle cx="844" cy="105" r="5"/>
+    <circle cx="1136" cy="364" r="5"/>
+    <circle cx="814" cy="477" r="4"/>
+  </g>
+  <rect x="88" y="126" width="5" height="356" rx="2.5" fill="#6de0c2"/>
+  <text x="128" y="190" fill="#6de0c2" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="6">BACKEND DEVELOPER</text>
+  <text x="124" y="276" fill="#edf2f7" font-family="Georgia, serif" font-size="58" font-weight="500">Muhammad Sayyah</text>
+  <text x="124" y="352" fill="#6de0c2" font-family="Georgia, serif" font-size="58" font-weight="500">Ghunaim</text>
+  <text x="128" y="416" fill="#bdcbd8" font-family="Inter, Arial, sans-serif" font-size="23">Node.js  ·  TypeScript  ·  NestJS  ·  Laravel</text>
+  <text x="128" y="493" fill="#8191a0" font-family="Inter, Arial, sans-serif" font-size="15" letter-spacing="3">APIS  /  DATA  /  INTEGRATIONS</text>
+</svg>
