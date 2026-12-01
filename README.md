@@ -1,35 +1,23 @@
 # Personal Portfolio Website
 
-A static portfolio website built with HTML, CSS, and JavaScript. It uses Three.js to render an animated 3D model and present the portfolio content.
+A responsive personal portfolio for Muhammad Sayyah Ghunaim, Backend Developer. The site keeps the original dark visual identity and 3D drone, with a recruiter-focused introduction, project summaries, skills, education, contact links, and a downloadable CV.
 
-## Live Demo
+## Run locally
 
-[View the portfolio](https://msg-webpage.onrender.com)
-
-## Run Locally
-
-The project has no package manager or build step. It loads Three.js and GSAP as browser modules from a CDN, so an internet connection is required.
-
-From the repository root, start a local web server:
+The site is static and has no build step or npm dependencies. From the repository root, start a local HTTP server:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open [http://localhost:8000](http://localhost:8000) in a browser with WebGL enabled. Serving the files over HTTP also allows the browser to load the 3D model and JavaScript modules correctly.
+Open [http://localhost:8000](http://localhost:8000). Use a modern browser with WebGL enabled to see the animated drone. The Three.js modules load from jsDelivr, so an internet connection is needed for the 3D scene. The rest of the portfolio remains usable if WebGL or the module CDN is unavailable. The 3D scene is not loaded on small screens or when reduced motion is enabled.
 
-## Project Files
+## Project files
 
-- `index.html` — Portfolio page structure and content
-- `style.css` — Layout and visual styling
-- `app.js` — Three.js scene, model animation, and scroll interactions
-- `drone.glb` — 3D model loaded by the page
-- `images/` — Page imagery
+- `index.html` — semantic page structure, metadata, project and contact content
+- `style.css` — responsive visual system and reduced-motion behavior
+- `app.js` — progressive 3D scene, scroll-based drone movement, and navigation/reveal effects
+- `drone.glb` — 3D model
+- `images/` — existing artwork, favicon, social preview, Wetube application screenshot, and CV PDF
 
-## Built With
-
-- HTML5
-- CSS3
-- JavaScript (ES modules)
-- Three.js
-- GSAP
+The ArenaLink, Wetube, and Telebat repository links point to public GitHub repositories. The Swishy project is described without a source or demo link because a matching public repository/live URL could not be verified. The attached CV is bundled at `images/cv/Muhammad-Sayyah-Ghunaim-CV.pdf`. Project screenshots were not available locally apart from the verified Wetube application preview.
