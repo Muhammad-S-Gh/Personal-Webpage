@@ -1,6 +1,6 @@
 # Personal Portfolio Website
 
-A responsive personal portfolio for Muhammad Sayyah Ghunaim, Backend Developer. The site keeps the original dark visual identity and 3D drone, with a recruiter-focused introduction, project summaries, skills, education, contact links, and a downloadable CV.
+A responsive personal portfolio for Muhammad Sayyah Ghunaim, Backend Developer. The site keeps the original dark visual identity and 3D drone, with a recruiter-focused introduction, project summaries, skills, education, contact links, and a CV linked from Google Drive.
 
 ## Live site
 
@@ -22,6 +22,6 @@ Open [http://localhost:8000](http://localhost:8000). Use a modern browser with W
 - `style.css` — responsive visual system and reduced-motion behavior
 - `app.js` — progressive 3D scene, scroll-based drone movement, and navigation/reveal effects
 - `drone.glb` — 3D model
-- `images/` — existing artwork, favicon, social preview, Wetube application screenshot, and CV PDF
+- `images/` — existing artwork, favicon, social preview, and Wetube application screenshot
 
-The ArenaLink, Wetube, and Telebat repository links point to public GitHub repositories. The Swishy project is described without a source or demo link because a matching public repository/live URL could not be verified. The attached CV is bundled at `images/cv/Muhammad-Sayyah-Ghunaim-CV.pdf`. Project screenshots were not available locally apart from the verified Wetube application preview.
+The ArenaLink, Wetube, and Telebat repository links point to public GitHub repositories. The Swishy project is described without a source or demo link because a matching public repository/live URL could not be verified. The CV link opens its Google Drive file. Project screenshots were not available locally apart from the verified Wetube application preview.
