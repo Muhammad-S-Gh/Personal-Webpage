@@ -168,18 +168,24 @@ async function initializeDrone() {
     const targetPosition = new THREE.Vector3(2.7, -0.35, 0);
     const targetRotation = new THREE.Euler(0, -0.8, 0);
     const positions = {
-      home: { position: [2.7, -0.35, 0], rotation: [0.05, -0.8, 0] },
-      about: { position: [3.15, -0.55, -0.6], rotation: [0.22, -0.42, 0.08] },
-      projects: { position: [3.25, 0.1, -0.8], rotation: [0.12, 0.55, -0.04] },
-      skills: { position: [2.8, -0.45, -0.7], rotation: [-0.12, 1.25, 0.06] },
-      education: { position: [3.25, 0.1, -0.6], rotation: [0.25, 2.2, -0.05] },
-      contact: { position: [2.8, -0.2, -0.7], rotation: [0.38, 3.4, 0.08] },
+      home: { position: [0.68, -0.35, 0], rotation: [0.05, -0.8, 0] },
+      about: { position: [-0.68, 1.1, -0.6], rotation: [0.22, -0.42, 0.08] },
+      projects: { position: [0.68, -1.2, -0.8], rotation: [0.12, 0.55, -0.04] },
+      skills: { position: [-0.68, 1.1, -0.7], rotation: [-0.12, 1.25, 0.06] },
+      education: { position: [0.68, -1.1, -0.6], rotation: [0.25, 2.2, -0.05] },
+      contact: { position: [0.68, 0.2, -0.7], rotation: [2, 3.2, 6.25] },
     };
 
     function setSection(sectionId) {
       const target = positions[sectionId];
       if (!target || !drone) return;
-      targetPosition.set(...target.position);
+      const horizontalLimit =
+        camera.position.z * Math.tan((camera.fov * Math.PI) / 360) * camera.aspect;
+      targetPosition.set(
+        target.position[0] * horizontalLimit,
+        target.position[1],
+        target.position[2],
+      );
       targetRotation.set(...target.rotation);
     }
 
@@ -247,6 +253,7 @@ async function initializeDrone() {
       renderer.setSize(width, height, false);
       camera.aspect = width / height;
       camera.updateProjectionMatrix();
+      sceneInstance?.setSection(activeSectionId());
     };
 
     window.addEventListener("resize", resizeHandler, { passive: true });

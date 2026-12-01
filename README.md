@@ -2,6 +2,10 @@
 
 A responsive personal portfolio for Muhammad Sayyah Ghunaim, Backend Developer. The site keeps the original dark visual identity and 3D drone, with a recruiter-focused introduction, project summaries, skills, education, contact links, and a downloadable CV.
 
+## Live site
+
+[View the portfolio](https://msg-webpage.onrender.com/)
+
 ## Run locally
 
 The site is static and has no build step or npm dependencies. From the repository root, start a local HTTP server:
