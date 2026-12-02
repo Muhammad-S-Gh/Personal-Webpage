@@ -22,6 +22,6 @@ Open [http://localhost:8000](http://localhost:8000). Use a modern browser with W
 - `style.css` — responsive visual system and reduced-motion behavior
 - `app.js` — progressive 3D scene, scroll-based drone movement, and navigation/reveal effects
 - `drone.glb` — 3D model
-- `images/` — existing artwork, favicon, social preview, and Wetube application screenshot
+- `images/` — artwork, favicon, social preview, and project previews for Wetube and Swishy
 
-The ArenaLink, Wetube, and Telebat repository links point to public GitHub repositories. The Swishy project is described without a source or demo link because a matching public repository/live URL could not be verified. The CV link opens its Google Drive file. Project screenshots were not available locally apart from the verified Wetube application preview.
+The ArenaLink, Wetube, and Telebat repository links point to public GitHub repositories. Swishy links to its [live demo](https://swishy-front.vercel.app/). Its portfolio preview is a locally stored dashboard illustration based on the provided app screenshot. The CV link opens its Google Drive file.

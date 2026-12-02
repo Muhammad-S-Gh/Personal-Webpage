@@ -692,7 +692,7 @@ p {
   color: var(--accent-bright);
 }
 
-.project-content > p:not(.project-note) {
+.project-content > p {
   margin-bottom: 1.35rem;
   color: var(--muted);
   font-size: 0.84rem;
@@ -730,13 +730,6 @@ p {
 
 .text-link:hover {
   color: white;
-}
-
-.project-note {
-  margin: auto 0 0;
-  color: var(--subtle);
-  font-size: 0.72rem;
-  font-style: italic;
 }
 
 .project-art {
@@ -780,12 +773,6 @@ p {
   background:
     radial-gradient(ellipse at 38% 55%, rgba(122, 91, 57, 0.28), transparent 42%),
     linear-gradient(140deg, #1d1b19, #11171c 70%);
-}
-
-.project-art-swishy {
-  background:
-    radial-gradient(ellipse at 58% 48%, rgba(75, 93, 139, 0.3), transparent 44%),
-    linear-gradient(140deg, #131925, #10161c 70%);
 }
 
 .art-label {
@@ -861,46 +848,6 @@ p {
   height: 1px;
   background: rgba(231, 183, 118, 0.65);
 }
-
-.shot-lines {
-  position: absolute;
-  width: 120px;
-  height: 120px;
-  border: 1px solid rgba(141, 180, 255, 0.36);
-  border-radius: 50%;
-}
-
-.shot-lines::before,
-.shot-lines::after {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  width: 100%;
-  height: 1px;
-  background: rgba(141, 180, 255, 0.25);
-  content: "";
-  transform: rotate(55deg);
-}
-
-.shot-lines::after {
-  transform: rotate(-55deg);
-}
-
-.shot-lines i,
-.shot-lines b {
-  position: absolute;
-  z-index: 1;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--blue);
-  box-shadow: 0 0 12px rgba(141, 180, 255, 0.7);
-}
-
-.shot-lines i:nth-child(1) { top: 16%; left: 56%; }
-.shot-lines i:nth-child(2) { top: 54%; left: 15%; }
-.shot-lines i:nth-child(3) { right: 14%; bottom: 24%; }
-.shot-lines b { top: 49%; left: 49%; width: 7px; height: 7px; background: var(--accent); }
 
 .skills-section {
   background: linear-gradient(180deg, rgba(16, 22, 29, 0.24), rgba(9, 13, 18, 0));
