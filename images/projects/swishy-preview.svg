@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="background" x1="1200" y1="0" x2="0" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#181A20"/>
+      <stop offset="1" stop-color="#101115"/>
+    </linearGradient>
+    <pattern id="stripes" width="38" height="38" patternUnits="userSpaceOnUse">
+      <rect width="19" height="38" fill="#22252D"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#background)"/>
+  <rect width="180" height="675" fill="#17191F"/>
+  <path d="M180 0v675" stroke="#2B2E37"/>
+  <rect x="17" y="18" width="30" height="30" rx="15" fill="#FF7100"/>
+  <circle cx="32" cy="33" r="9" stroke="#fff" stroke-width="1.5"/>
+  <path d="M23 33h18M32 24c4 4 4 14 0 18M32 24c-4 4-4 14 0 18" stroke="#fff" stroke-width="1"/>
+  <text x="56" y="40" fill="#F2F1F8" font-family="Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="1">SWISHY</text>
+  <rect x="10" y="81" width="160" height="37" rx="9" fill="#342219" stroke="#7D390B"/>
+  <rect x="24" y="94" width="12" height="12" rx="2" stroke="#FF7100" stroke-width="2"/>
+  <text x="46" y="106" fill="#FF7100" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".7">DASHBOARD</text>
+  <g fill="#75809D" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing=".7">
+    <text x="46" y="151">SESSION</text>
+    <text x="46" y="191">CALENDAR</text>
+    <text x="46" y="231">COURT MAP</text>
+    <text x="46" y="271">HISTORY</text>
+    <text x="46" y="311">TUTORIALS</text>
+  </g>
+  <g stroke="#75809D" stroke-width="1.6">
+    <circle cx="30" cy="147" r="7"/><path d="M30 142v10m-5-5h10"/>
+    <rect x="23" y="179" width="14" height="13" rx="2"/><path d="M26 176v5m8-5v5m-11 2h14"/>
+    <path d="M23 222a7 7 0 0 1 14 0v7H23zM30 229v-5"/>
+    <circle cx="30" cy="264" r="7"/><path d="M30 260v5l3 2"/>
+    <path d="M23 300h14v11H23zM26 304h8m-8 3h6"/>
+  </g>
+  <text x="350" y="59" fill="#7887A7" font-family="Arial,sans-serif" font-size="12">Good morning,</text>
+  <text x="350" y="101" fill="#F0EFF7" font-family="Arial,sans-serif" font-size="36" font-weight="900">MG</text>
+  <rect x="976" y="27" width="130" height="49" rx="12" fill="#1B1D24" stroke="#2B2E37"/>
+  <text x="996" y="57" font-family="Arial,sans-serif" font-size="19">🔥</text>
+  <text x="1023" y="53" fill="#FF7100" font-family="Arial,sans-serif" font-size="20" font-weight="800">0</text>
+  <text x="1023" y="66" fill="#75809D" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.2">STREAK</text>
+  <g>
+    <rect x="350" y="124" width="177" height="82" rx="11" fill="#1B1D24" stroke="#2B2E37"/>
+    <rect x="538" y="124" width="177" height="82" rx="11" fill="#1B1D24" stroke="#2B2E37"/>
+    <rect x="726" y="124" width="177" height="82" rx="11" fill="#1B1D24" stroke="#2B2E37"/>
+    <rect x="914" y="124" width="192" height="82" rx="11" fill="#1B1D24" stroke="#2B2E37"/>
+    <g fill="#7D8AA7" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.1">
+      <text x="365" y="145">AVG SCORE</text><text x="553" y="145">SESSIONS</text>
+      <text x="741" y="145">BEST SHOT</text><text x="929" y="145">FG%</text>
+    </g>
+    <g font-family="Arial,sans-serif" font-size="25" font-weight="800">
+      <text x="365" y="175" fill="#FF7100">0</text><text x="553" y="175" fill="#F0EFF7">0</text>
+      <text x="741" y="175" fill="#F0EFF7">84</text><text x="929" y="175" fill="#F0EFF7">100%</text>
+    </g>
+    <g fill="#7887A7" font-family="Arial,sans-serif" font-size="9">
+      <text x="365" y="192">this week</text><text x="553" y="192">this month</text>
+      <text x="741" y="192">Paint</text><text x="929" y="192">Last Session</text>
+    </g>
+  </g>
+  <rect x="350" y="224" width="756" height="207" rx="12" fill="#1B1D24" stroke="#2B2E37"/>
+  <text x="368" y="252" fill="#F0EFF7" font-family="Arial,sans-serif" font-size="14" font-weight="800" letter-spacing=".5">SCORE TREND</text>
+  <text x="1016" y="249" fill="#7887A7" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">RECENT SESSIONS</text>
+  <g stroke="#30333D" stroke-dasharray="3 4">
+    <path d="M410 274h671M410 309h671M410 344h671M410 379h671"/>
+    <path d="M410 274v113m114-113v113m114-113v113m114-113v113m114-113v113m114-113v113"/>
+  </g>
+  <path d="M410 353c39-19 59-35 114-28s74 9 114 11 76-5 114-3 72-10 114-10 72-5 114 3 62 12 101 19" stroke="#FF7100" stroke-width="3"/>
+  <g fill="#FF7100">
+    <circle cx="410" cy="353" r="4"/><circle cx="524" cy="325" r="4"/><circle cx="638" cy="336" r="4"/>
+    <circle cx="752" cy="333" r="4"/><circle cx="866" cy="323" r="4"/><circle cx="980" cy="323" r="4"/>
+    <circle cx="1081" cy="345" r="4"/>
+  </g>
+  <g fill="#7887A7" font-family="Arial,sans-serif" font-size="8">
+    <text x="393" y="278">100</text><text x="398" y="313">75</text><text x="398" y="348">50</text>
+    <text x="398" y="383">25</text><text x="403" y="399">0</text>
+  </g>
+  <rect x="350" y="450" width="376" height="169" rx="12" fill="#1B1D24" stroke="#2B2E37"/>
+  <text x="368" y="479" fill="#F0EFF7" font-family="Arial,sans-serif" font-size="14" font-weight="800">LAST SESSION</text>
+  <text x="671" y="477" fill="#FF7100" font-family="Arial,sans-serif" font-size="8" font-weight="700">VIEW →</text>
+  <text x="368" y="507" fill="#7887A7" font-family="Arial,sans-serif" font-size="10">Aug 17, 2026 · 1 min</text>
+  <text x="368" y="553" fill="#FF7100" font-family="Arial,sans-serif" font-size="37" font-weight="900">63</text>
+  <text x="368" y="572" fill="#7887A7" font-family="Arial,sans-serif" font-size="10">avg score</text>
+  <rect x="368" y="586" width="48" height="20" rx="5" fill="#15171D"/>
+  <rect x="423" y="586" width="73" height="20" rx="5" fill="#15171D"/>
+  <rect x="503" y="586" width="43" height="20" rx="5" fill="#15171D"/>
+  <text x="377" y="600" fill="#00D887" font-family="Arial,sans-serif" font-size="8" font-weight="700">1 MADE</text>
+  <text x="433" y="600" fill="#8993A9" font-family="Arial,sans-serif" font-size="8" font-weight="700">1 ATTEMPT</text>
+  <text x="512" y="600" fill="#FFD700" font-family="Arial,sans-serif" font-size="8" font-weight="700">100%</text>
+  <rect x="742" y="450" width="364" height="169" rx="12" fill="#1B1D24" stroke="#2B2E37"/>
+  <text x="760" y="479" fill="#F0EFF7" font-family="Arial,sans-serif" font-size="14" font-weight="800">TRAINING ZONES</text>
+  <rect x="760" y="495" width="328" height="108" rx="7" fill="url(#stripes)" stroke="#686C77"/>
+  <path d="M774 495v41c0 52 51 84 150 84s150-32 150-84v-41M774 535h300M924 495v59m-40 0a40 40 0 0 0 80 0m-80 0h80m-40-59v17" stroke="#D3D3D7" stroke-width="1.2"/>
+  <rect x="894" y="495" width="60" height="59" fill="#65402B" fill-opacity=".72"/>
+  <path d="M911 514h26m-13-7v7" stroke="#E6D6C7" stroke-width="2"/>
+  <ellipse cx="924" cy="522" rx="5" ry="3" stroke="#FF7100" stroke-width="2"/>
+</svg>
