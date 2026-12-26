@@ -483,6 +483,7 @@ p {
 }
 
 .about-section,
+.experience-section,
 .projects-section,
 .skills-section,
 .education-section,
@@ -557,6 +558,78 @@ p {
 .note-foot b {
   padding-inline: 0.25rem;
   color: var(--accent);
+}
+
+.experience-list {
+  border-top: 1px solid var(--line);
+}
+
+.experience-item {
+  display: grid;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  grid-template-columns: minmax(190px, 0.42fr) minmax(0, 1fr);
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.experience-period {
+  padding-top: 0.25rem;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+}
+
+.experience-detail {
+  max-width: 760px;
+}
+
+.experience-type {
+  margin-bottom: 0.45rem;
+  color: var(--subtle);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.experience-detail h3 {
+  margin-bottom: 0.25rem;
+  color: #e9eef3;
+  font-family: var(--serif);
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+}
+
+.experience-organization {
+  margin-bottom: 0.9rem;
+  color: #c7d3de;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.experience-detail > p:last-child,
+.experience-detail li {
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.75;
+}
+
+.experience-detail ul {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.experience-detail li::marker {
+  color: var(--accent);
+}
+
+.experience-item-volunteer .experience-detail > p:last-child {
+  margin-bottom: 0;
 }
 
 .section-heading-row {
@@ -773,6 +846,22 @@ p {
   background:
     radial-gradient(ellipse at 38% 55%, rgba(122, 91, 57, 0.28), transparent 42%),
     linear-gradient(140deg, #1d1b19, #11171c 70%);
+}
+
+.project-art-nexora {
+  background:
+    radial-gradient(ellipse at 62% 48%, rgba(74, 86, 137, 0.32), transparent 42%),
+    linear-gradient(140deg, #171923, #10151d 70%);
+}
+
+.project-art-nexora .art-orbit {
+  border-color: rgba(141, 180, 255, 0.42);
+}
+
+.project-art-iq {
+  background:
+    radial-gradient(ellipse at 38% 55%, rgba(50, 114, 104, 0.3), transparent 42%),
+    linear-gradient(140deg, #121c20, #10171d 70%);
 }
 
 .art-label {
@@ -1182,6 +1271,7 @@ p {
   }
 
   .about-section,
+  .experience-section,
   .projects-section,
   .skills-section,
   .education-section,
@@ -1201,6 +1291,16 @@ p {
   .about-grid {
     gap: 1.5rem;
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .experience-item {
+    gap: 0.7rem;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1.5rem 0;
+  }
+
+  .experience-period {
+    font-size: 0.67rem;
   }
 
   .about-copy {
