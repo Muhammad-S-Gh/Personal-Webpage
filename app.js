@@ -197,7 +197,9 @@ async function initializeDrone() {
         if (generation !== sceneGeneration) return;
 
         drone = gltf.scene;
-        drone.position.set(3.2, 0.1, 0);
+        const verticalLimit =
+          camera.position.z * Math.tan((camera.fov * Math.PI) / 360);
+        drone.position.set(0, verticalLimit + 1.4, 0);
         drone.rotation.set(0.05, -0.8, 0);
         drone.scale.setScalar(1.15);
         scene.add(drone);
